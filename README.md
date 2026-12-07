@@ -1,3 +1,8 @@
+<!-- ========== BANNER ========== -->
+<p align="center">
+  <img src="./banner_GusnaldiRPH.png" width="100%" alt="Banner GusnaldiRPH" />
+</p>
+
 <!-- ========== ABOUT ========== -->
 <h2 align="center">👨‍💻 Tentang Saya</h2>
 
