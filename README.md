@@ -1,26 +1,3 @@
-<!-- ========== BANNER ========== -->
-<div align="center">
-  <img src="./file_00000000bfc081fa8d76da9a87c21195.png" width="100%" alt="Banner" />
-</div>
-
-<!-- ========== TYPING ANIMATION ========== -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Selamat+Datang+di+Profil+Saya!;Full-Stack+Developer;Mari+Berkolaborasi!"
-      alt="Typing SVG"
-    />
-  </a>
-</div>
-
-<br />
-
-<!-- ========== PROFILE ========== -->
-<div align="center">
-
-  <img src="./IMG-20260819-WA0001.jpg" width="420" alt="Foto profil" />
-
-<pre>
  ██████╗ ██╗   ██╗███████╗███╗   ██╗ █████╗ ██╗     ██████╗ ██╗
 ██╔════╝ ██║   ██║██╔════╝████╗  ██║██╔══██╗██║     ██╔══██╗██║
 ██║  ███╗██║   ██║███████╗██╔██╗ ██║███████║██║     ██║  ██║██║
